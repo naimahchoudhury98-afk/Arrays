@@ -28,3 +28,20 @@ console.log(favouriteFood
 favouriteFood[4]= "Tacos";
 console.log(favouriteFood)
 
+//favourite colour
+
+const favouriteColour = [ 
+    "red","blue","black","orange"
+];
+console.log(favouriteColour)
+
+favouriteColour[4]= "Yellow"
+console.log(favouriteColour)
+
+//favouriteNumber
+
+const favouriteNumber= ["2","4","10"];
+console.log(favouriteNumber)
+
+favouriteNumber[3]= "7"
+console.log(favouriteNumber)
